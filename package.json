@@ -65,11 +65,6 @@
     "yarn": ">= 1.21.1"
   },
   "resolutions": {
-    "js-yaml": "^4.3.2",
-    "glob": "^10.5.0",
-    "qs": "6.15.3",
-    "**/glob/minimatch": "9.0.7",
-    "**/readdir-glob/minimatch": "5.1.8",
-    "**/micromatch/picomatch": "2.3.2"
+    "js-yaml": "^4.3.2"
   }
 }

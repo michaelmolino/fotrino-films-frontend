@@ -11,9 +11,10 @@ This project is under active development and should be considered pre-production
 [![Live Demo](https://img.shields.io/badge/Visit-Live%20Demo-1f7a8c?style=for-the-badge)](https://films.fotrino.com/)
 [![Uptime Robot ratio (30 days)](https://img.shields.io/uptimerobot/ratio/m790680436-a2d6dce12fb55d496ecc9bd2?style=for-the-badge&label=Status%20Monitor&link=https%3A%2F%2Fstats.uptimerobot.com%2F7YZWdybJAr)](https://stats.uptimerobot.com/7YZWdybJAr)
 
-[![Chromium HSTS preload](https://img.shields.io/hsts/preload/films.fotrino.com?style=for-the-badge)](https://hstspreload.org/?domain=films.fotrino.com)
+[![Chromium HSTS preload](https://img.shields.io/hsts/preload/fotrino.com?style=for-the-badge)](https://hstspreload.org/?domain=fotrino.com)
 [![SSL Labs SSL Server Test](https://img.shields.io/badge/SSL%20LABS-A%2B-brightgreen?style=for-the-badge)](https://www.ssllabs.com/ssltest/analyze.html?d=films.fotrino.com)
 [![Mozilla HTTP Observatory Grade](https://img.shields.io/mozilla-observatory/grade/films.fotrino.com?publish&style=for-the-badge)](https://observatory.mozilla.org/analyze/films.fotrino.com)
+[![Post-quantum key exchange](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.wiz.io%2Fapi%2Fpqc-tester%3Fdomain%3Dfilms.fotrino.com&query=%24.pqc&label=Post-quantum%20key%20exchange&color=blue&style=for-the-badge)](https://www.wiz.io/api/pqc-tester?domain=films.fotrino.com)
 
 The demo runs on a small deployment for evaluation purposes. It is not representative of production scale or performance characteristics. The service may be intermittently unavailable due to maintenance, resets, or resource constraints.
 

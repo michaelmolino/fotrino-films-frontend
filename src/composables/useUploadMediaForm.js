@@ -453,7 +453,7 @@ export function useUploadMediaForm() {
   }, VALIDATION_DEBOUNCE_MS)
 
   function queueValidation() {
-    debouncedRefreshValidation()
+    void debouncedRefreshValidation()
   }
 
   function onMediaStepPayloadUpdate(partial) {
@@ -490,12 +490,12 @@ export function useUploadMediaForm() {
       }
     }
 
-    handleFile(file, 'upload')
+    void handleFile(file, 'upload')
     queueValidation()
   }
 
   function onMediaStepPreviewUpdate(file) {
-    handleFile(file, 'preview')
+    void handleFile(file, 'preview')
     queueValidation()
   }
 
@@ -505,7 +505,7 @@ export function useUploadMediaForm() {
   }
 
   function onChannelStepCoverUpdate(file) {
-    handleFile(file, 'cover')
+    void handleFile(file, 'cover')
     queueValidation()
   }
 
@@ -515,7 +515,7 @@ export function useUploadMediaForm() {
   }
 
   function onAlbumStepPosterUpdate(file) {
-    handleFile(file, 'poster')
+    void handleFile(file, 'poster')
     queueValidation()
   }
 
