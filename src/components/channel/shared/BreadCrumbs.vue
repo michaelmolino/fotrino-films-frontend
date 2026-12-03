@@ -53,7 +53,7 @@ const breadcrumbs = computed(() => {
         })
       }
 
-      privateAlbumBreadcrumbs[privateAlbumBreadcrumbs.length - 1].to = null
+      privateAlbumBreadcrumbs.at(-1).to = null
       return privateAlbumBreadcrumbs
     }
 
