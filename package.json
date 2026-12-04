@@ -31,7 +31,7 @@
     "plyr": "^3.8.5",
     "quasar": "2.36.0",
     "vue": "^3.5.46",
-    "vue-router": "^5.5.3"
+    "vue-router": "^5.6.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -46,7 +46,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-promise": "^7.3.0",
     "eslint-plugin-quasar": "^1.0.0",
-    "eslint-plugin-vue": "^10.12.1",
+    "eslint-plugin-vue": "^10.13.0",
     "globals": "^17.14.0",
     "postcss": "^8.5.34",
     "prettier": "3",
