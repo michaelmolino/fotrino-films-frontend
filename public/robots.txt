@@ -1,3 +1,21 @@
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+User-agent: Slackbot
+User-agent: Slack-ImgProxy
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Discordbot
+User-agent: TelegramBot
+User-agent: SkypeUriPreview
+User-agent: vkShare
+User-agent: Pinterestbot
+User-agent: Applebot
+Allow: /c/
+Allow: /a/
+Allow: /m/
+Allow: /private/
+
 User-agent: *
 Disallow: /c/
 Disallow: /a/
