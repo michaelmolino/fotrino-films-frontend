@@ -67,8 +67,6 @@
   "resolutions": {
     "glob": "^14.0.6",
     "js-yaml": "^4.3.2",
-    "vite-plugin-istanbul/test-exclude/glob": "^14.0.6",
-    "**/glob/minimatch": "^11.0.1",
     "**/test-exclude/minimatch": "^11.0.1"
   }
 }
