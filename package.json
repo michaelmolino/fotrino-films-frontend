@@ -65,8 +65,10 @@
     "yarn": ">= 1.21.1"
   },
   "resolutions": {
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "js-yaml": "^4.3.2",
-    "**/test-exclude/minimatch": "^11.0.1"
+    "**/@eslint/config-array/minimatch": "^11.0.25",
+    "**/eslint/minimatch": "^11.0.25",
+    "**/test-exclude/minimatch": "^11.0.25"
   }
 }
